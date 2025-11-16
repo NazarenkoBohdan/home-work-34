@@ -1,0 +1,19 @@
+{
+  "name": "webpack-demo",
+  "version": "1.0.0",
+  "description": "Demo project with Webpack, hashed filenames, fonts, images, CSS and optimized libraries",
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production"
+  },
+  "devDependencies": {
+    "webpack": "^5.85.0",
+    "webpack-cli": "^5.1.0",
+    "webpack-dev-server": "^4.15.0",
+    "html-webpack-plugin": "^5.5.0",
+    "clean-webpack-plugin": "^4.0.0",
+    "css-loader": "^6.8.0",
+    "style-loader": "^3.3.3",
+    "file-loader": "^6.2.0"
+  }
+}

@@ -1,0 +1,15 @@
+@font-face {
+    font-family: 'OpenSans';
+    src: url('./assets/fonts/OpenSans-Regular.ttf') format('truetype');
+}
+
+body {
+    font-family: 'OpenSans', Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+img {
+    width: 150px;
+}
